@@ -1,0 +1,1175 @@
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Food Ordering Website</title>
+    <link rel="shortcut icon" href="https://img.freepik.com/premium-vector/restaurant-logo-design-template_79169-56.jpg?w=2000" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+
+    <nav class="navbar container">
+
+        <div class="logo">
+            <i class="fa-solid fa-utensils"></i>
+            <span>Royal<span>Bites</span></span>
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#menu" class="nav-btn">
+            Order Now
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            WELCOME TO ROYAL BITES
+        </p>
+
+        <h1>
+            Delicious Food<br>
+            <span>Delivered To You</span>
+        </h1>
+
+        <p>
+            Enjoy freshly prepared meals made with premium ingredients,
+            authentic flavors and lots of love.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="primary-btn">
+                Explore Menu
+               
+            </a>
+
+            <a href="#contact" class="secondary-btn">
+                Contact Us
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED ITEMS ================= -->
+
+<section class="featured section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <p>OUR SPECIALS</p>
+            <h2>Featured <span>Items</span></h2>
+           
+            <p class="heading-text">
+                Taste our customer's favorite dishes prepared by our expert chefs.
+            </p>
+        </div>
+
+
+        <div class="food-grid">
+
+            <!-- Food 1 -->
+
+            <div class="food-card">
+
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                         alt="Cheese Burger">
+
+                    <span class="badge">Popular</span>
+
+                    <button class="heart">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                </div>
+
+                <div class="food-info">
+
+                    <div class="food-title">
+                        <h3>Royal Cheese Burger</h3>
+                        <span>₹249</span>
+                    </div>
+
+                    <p>
+                        Juicy chicken patty with fresh vegetables,
+                        cheese and our special sauce.
+                    </p>
+
+                    <a href="#contact" class="order-link">
+                        Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 2 -->
+
+            <div class="food-card">
+
+                <div class="food-image">
+
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80"
+                         alt="Chicken Wings">
+
+                    <span class="badge">Best Seller</span>
+
+                    <button class="heart">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div class="food-title">
+                        <h3>Spicy Chicken Wings</h3>
+                        <span>₹299</span>
+                    </div>
+
+                    <p>
+                        Crispy chicken wings coated with our
+                        delicious spicy special sauce.
+                    </p>
+
+                    <a href="#contact" class="order-link">
+                        Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 3 -->
+
+            <div class="food-card">
+
+                <div class="food-image">
+
+                    <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=600&q=80"
+                         alt="Chicken Mandhi">
+
+                    <span class="badge">Chef's Choice</span>
+
+                    <button class="heart">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div class="food-title">
+                        <h3>Royal Chicken Mandhi</h3>
+                        <span>₹699</span>
+                    </div>
+
+                    <p>
+                        Traditional Arabian rice served with
+                        juicy chicken and special spices.
+                    </p>
+
+                    <a href="#contact" class="order-link">
+                        Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 4 -->
+
+            <div class="food-card">
+
+                <div class="food-image">
+
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80"
+                         alt="Chocolate Dessert">
+
+                    <span class="badge">New</span>
+
+                    <button class="heart">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+                <div class="food-info">
+
+                    <div class="food-title">
+                        <h3>Chocolate Brownie</h3>
+                        <span>₹179</span>
+                    </div>
+
+                    <p>
+                        Soft chocolate brownie served with
+                        creamy chocolate sauce.
+                    </p>
+
+                    <a href="#contact" class="order-link">
+                        Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MENU ================= -->
+
+<section id="menu" class="menu section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>OUR MENU</p>
+
+            <h2>Explore Our <span>Menu</span></h2>
+
+            
+
+            <p class="heading-text">
+                From tasty starters to delicious desserts,
+                we have something for everyone.
+            </p>
+
+        </div>
+
+
+        <!-- Starters -->
+
+        <div class="menu-category">
+
+            <h3 class="category-title">
+                
+                Starters
+            </h3>
+
+
+            <div class="menu-list">
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=300&q=80"
+                         alt="Chicken 65">
+
+                    <div class="menu-details">
+                        <h4>Chicken 65</h4>
+                        <p>
+                            Crispy fried chicken with Indian spices.
+                        </p>
+                    </div>
+
+                    <strong>₹249</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=300&q=80"
+                         alt="Chicken Wings">
+
+                    <div class="menu-details">
+                        <h4>Chicken Wings</h4>
+                        <p>
+                            Crispy wings served with special sauce.
+                        </p>
+                    </div>
+
+                    <strong>₹299</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=300&q=80"
+                         alt="Cheese Balls">
+
+                    <div class="menu-details">
+                        <h4>Cheese Balls</h4>
+                        <p>
+                            Golden crispy cheese balls with dip.
+                        </p>
+                    </div>
+
+                    <strong>₹199</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Main Course -->
+
+        <div class="menu-category">
+
+            <h3 class="category-title">
+                
+                Main Course
+            </h3>
+
+
+            <div class="menu-list">
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=300&q=80"
+                         alt="Chicken Mandhi">
+
+                    <div class="menu-details">
+                        <h4>Royal Chicken Mandhi</h4>
+                        <p>
+                            Arabian rice with tender grilled chicken.
+                        </p>
+                    </div>
+
+                    <strong>₹699</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=300&q=80"
+                         alt="Pasta">
+
+                    <div class="menu-details">
+                        <h4>Creamy Chicken Pasta</h4>
+                        <p>
+                            Creamy pasta with chicken and herbs.
+                        </p>
+                    </div>
+
+                    <strong>₹349</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=300&q=80"
+                         alt="Noodles">
+
+                    <div class="menu-details">
+                        <h4>Dragon Chicken Noodles</h4>
+                        <p>
+                            Spicy noodles with crispy chicken.
+                        </p>
+                    </div>
+
+                    <strong>₹329</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Desserts -->
+
+        <div class="menu-category">
+
+            <h3 class="category-title">
+               
+                Desserts
+            </h3>
+
+
+            <div class="menu-list">
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=300&q=80"
+                         alt="Brownie">
+
+                    <div class="menu-details">
+                        <h4>Chocolate Brownie</h4>
+                        <p>
+                            Soft and delicious chocolate brownie.
+                        </p>
+                    </div>
+
+                    <strong>₹179</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=300&q=80"
+                         alt="Ice Cream">
+
+                    <div class="menu-details">
+                        <h4>Royal Ice Cream</h4>
+                        <p>
+                            Creamy vanilla ice cream with toppings.
+                        </p>
+                    </div>
+
+                    <strong>₹149</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Beverages -->
+
+        <div class="menu-category">
+
+            <h3 class="category-title">
+              
+                Beverages
+            </h3>
+
+
+            <div class="menu-list">
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1582576163090-3d7a3d0b8f2a?auto=format&fit=crop&w=300&q=80"
+                         alt="Oreo Shake">
+
+                    <div class="menu-details">
+                        <h4>Oreo Blast Shake</h4>
+                        <p>
+                            Thick Oreo milkshake with whipped cream.
+                        </p>
+                    </div>
+
+                    <strong>₹199</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300&q=80"
+                         alt="Mango Shake">
+
+                    <div class="menu-details">
+                        <h4>Mango Magic Shake</h4>
+                        <p>
+                            Fresh mango shake with creamy texture.
+                        </p>
+                    </div>
+
+                    <strong>₹179</strong>
+
+                </div>
+
+
+                <div class="menu-item">
+
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=300&q=80"
+                         alt="Cold Coffee">
+
+                    <div class="menu-details">
+                        <h4>Cold Coffee</h4>
+                        <p>
+                            Chilled coffee topped with whipped cream.
+                        </p>
+                    </div>
+
+                    <strong>₹159</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about section">
+
+    <div class="container about-container">
+
+        <div class="about-images">
+
+            <img class="about-main"
+                 src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=80"
+                 alt="Restaurant">
+
+           
+
+        </div>
+
+
+        <div class="about-content">
+
+            <p class="small-title">ABOUT ROYAL BITES</p>
+
+            <h2>
+                Good Food Creates
+                <span>Great Memories</span>
+            </h2>
+
+            <p>
+                Royal Bites started its journey with a simple dream:
+                to serve delicious and affordable food to everyone.
+                Over the years, our restaurant has become a favorite
+                destination for families, friends and food lovers.
+            </p>
+
+            <p>
+                Our chefs use fresh ingredients, traditional recipes
+                and modern cooking techniques to create unforgettable
+                flavors.
+            </p>
+
+
+            <div class="about-features">
+
+                <div>
+                    <i class="fa-solid fa-check"></i>
+                    <span>Fresh Ingredients</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-check"></i>
+                    <span>Expert Chefs</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-check"></i>
+                    <span>Fast Delivery</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-check"></i>
+                    <span>Affordable Prices</span>
+                </div>
+
+            </div>
+
+            <a href="#contact" class="primary-btn">
+                Learn More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>WHY CHOOSE US</p>
+
+            <h2>We Make Your Food <span>Experience Better</span></h2>
+
+
+        </div>
+
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Fresh Food</h3>
+                <p>
+                    We use fresh and high-quality ingredients
+                    in every dish.
+                </p>
+            </div>
+
+
+            <div class="why-card">
+                <i class="fa-solid fa-kitchen-set" style="color: rgb(206, 72, 72);"></i>
+                <h3>Expert Chefs</h3>
+                <p>
+                    Our experienced chefs prepare every dish
+                    with passion.
+                </p>
+            </div>
+
+
+            <div class="why-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Fast Delivery</h3>
+                <p>
+                    Get your favorite food delivered quickly
+                    and safely.
+                </p>
+            </div>
+
+
+            <div class="why-card">
+                <i class="fa-solid fa-star"></i>
+                <h3>Best Quality</h3>
+                <p>
+                    Quality, taste and customer satisfaction
+                    are our priorities.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--OFFERS  -->
+
+<section id="offers" class="offers section">
+
+    <div class="container">
+
+        <div class="offer-box">
+
+            <div class="offer-content">
+
+                <p>LIMITED TIME OFFER</p>
+
+                <h2>
+                    Get 20% OFF<br>
+                    Your First Order
+                </h2>
+
+                <p>
+                    Order delicious food from Royal Bites
+                    and enjoy an exclusive discount.
+                </p>
+
+                <a href="#menu" class="primary-btn">
+                    Order Now
+                </a>
+
+            </div>
+
+
+            <div class="offer-image">
+
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+                     alt="Food Offer">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!--  TESTIMONIALS  -->
+
+<section class="testimonials section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>TESTIMONIALS</p>
+
+            <h2>What Our Customers <span>Say</span></h2>
+
+            
+
+        </div>
+
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <div class="customer">
+                    <img src="https://i.pravatar.cc/100?img=47"
+                         alt="Customer">
+
+                    <div>
+                        <h4>Anjitha</h4>
+                        <small>Food Lover</small>
+                    </div>
+                </div><br><br>
+             
+
+                <p>
+                    "The food was absolutely delicious.
+                    The chicken mandhi was amazing and
+                    the service was excellent."
+                </p>
+
+                
+
+            </div>
+
+
+            <div class="testimonial-card">
+
+                 <div class="customer">
+                    <img src="https://i.pravatar.cc/100?img=12"
+                         alt="Customer">
+
+                    <div>
+                        <h4>Rahul</h4>
+                        <small>Regular Customer</small>
+                    </div>
+                </div><br><br>
+
+
+                <p>
+                    "Royal Bites has become my favorite
+                    restaurant. Great food, reasonable
+                    prices and fast delivery."
+                </p>
+
+               
+            </div>
+
+
+            <div class="testimonial-card">
+
+                   <div class="customer">
+                    <img src="https://i.pravatar.cc/100?img=32"
+                         alt="Customer">
+
+                    <div>
+                        <h4>Meera</h4>
+                        <small>Happy Customer</small>
+                    </div>
+                </div><br><br>
+
+                <p>
+                    "Amazing atmosphere and delicious
+                    food. Perfect place for spending time
+                    with family and friends."
+                </p>
+
+             
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" class="gallery section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>FOOD GALLERY</p>
+
+            <h2>Our Delicious <span>Moments</span></h2>
+
+           
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80"
+                     alt="Food">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80"
+                     alt="Pizza">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=600&q=80"
+                     alt="Pasta">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80"
+                     alt="Restaurant">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80"
+                     alt="Healthy Food">
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80"
+                     alt="Dessert">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT  -->
+
+<section id="contact" class="contact section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>GET IN TOUCH</p>
+
+            <h2>Contact <span>Us</span></h2>
+
+           
+
+            <p class="heading-text">
+                Have a question or feedback? Send us a message.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <!-- Contact Information -->
+
+            <div class="contact-info">
+
+                <h3>Let's Talk</h3>
+
+                <p>
+                    We would love to hear from you.
+                    Contact us for bookings, inquiries
+                    or feedback.
+                </p>
+
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                        <h4>Address</h4>
+                        <p>
+                            MG Road, Thrissur,<br>
+                            Kerala, India - 680001
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+91 98765 43210</p>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@royalbites.com</p>
+                    </div>
+
+                </div>
+
+
+                <div class="social-icons">
+
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Contact Form -->
+
+            <div class="contact-form">
+
+                <form>
+
+                    <div class="form">
+
+                        <div class="input-group">
+
+                            <label>Username</label>
+
+                            <input type="text"
+                                   placeholder="Enter your name"
+                                   required>
+
+                        </div>
+                       </div> 
+
+
+                        <div class="input-group">
+
+                            <label>Email</label>
+
+                            <input type="email"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+                    
+
+
+                    <div class="input-group">
+
+                        <label>Phone</label>
+
+                        <input type="tel"
+                               placeholder="Enter your phone number">
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Message</label>
+
+                        <textarea rows="6"
+                                  placeholder="Write your message..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-btn">
+                        Send Message
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- Google Map -->
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps?q=Thrissur%20Kerala&output=embed"
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!--  FOOTER-->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div class="footer-about">
+
+            <div class="logo footer-logo">
+                <i class="fa-solid fa-utensils"></i>
+                <span>Royal<span>Bites</span></span>
+            </div>
+
+            <p>
+                Delicious food, unforgettable moments.
+                We serve fresh and tasty meals made
+                with love.
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Our Menu</h3>
+
+            <a href="#menu">Starters</a>
+            <a href="#menu">Main Course</a>
+            <a href="#menu">Desserts</a>
+            <a href="#menu">Beverages</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>Contact</h3>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                MG Road, Thrissur
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 98765 43210
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@royalbites.com
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            © 2026 Royal Bites. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- Back To Top -->
+
+<a href="#home" class="back-top">
+    <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+
+
+</body>
+</html>
